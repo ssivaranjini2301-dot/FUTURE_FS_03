@@ -22,7 +22,7 @@ FRUITBAE is a modern café website concept featuring fresh drinks, fruit bowls, 
 
 ## Live Website
 
-[View Website](PASTE_YOUR_GITHUB_PAGES_LINK_HERE)
+[View Website](https://ssivaranjini2301-dot.github.io/FUTURE_FS_03/)
 
 ## Disclaimer
 
